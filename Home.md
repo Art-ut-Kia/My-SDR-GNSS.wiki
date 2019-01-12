@@ -19,3 +19,5 @@ Despite a carefull respect of the procedure in the user manuals, I didn't succed
 Some forums gave me the root cause: the frequency accuracy of the SDR tuner isn't accurate enough.
 Explanations: a GNSS receiver hs to cope with some Doppler shift due to SV's velocity. The Doppler shift is rather huge when compared with GNSS SVs clocks accuracy (<1PPB), but it turns to bee peanuts when compared with SDR clock accuracy (several PPMs).
 Hence I purshased an accurate TCXO (frequency offset <0.5PPM)
+
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/My-SDR-GNSS/master/Wiki%20Illustrations/Tcxo.png" width="1000">
