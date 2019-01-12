@@ -4,7 +4,7 @@ The following picture gather all the hardware required to operate the SDR-GNSS:
 
 o	The core is the SDR itself with R820T2 tuner and RTL2832U USB interface. This item was purchased [here](https://www.amazon.fr/gp/product/B013Q94CT6/ref=ppx_yo_dt_b_asin_title_o03__o00_s00?ie=UTF8&psc=1).
 
-o	The antenna that is delivered with the SDR is for TV reception. No chance to receive any GNSS signal with this one. A GNSS-dedicated antenna is mandatory. Moreover, the SDR tuner is not sensitive enough to cope with GNSS signals through a passive antenna. An amplified antenna (AKA active antenna) is necessary. I reused the antenna that was delivered with the 1st generation Piksi from Swift Navigation that I bought for benchmarking purposes sometimes ago. An amplified GNSS antenna can also be bought from several cheap sources.
+o	The antenna that is delivered with the SDR is for TV reception. No chance to receive any GNSS signal with this one. A GNSS-dedicated antenna is mandatory. Moreover, the SDR tuner is not sensitive enough to cope with GNSS signals through a passive antenna. An amplified antenna (AKA active antenna) is necessary. I reused the antenna that was delivered with the [1st generation Piksi](https://www.kickstarter.com/projects/swiftnav/piksi-the-rtk-gps-receiver?ref=er2kv0) from (Swift Navigation)[https://www.swiftnav.com/] that I bought for benchmarking purposes sometimes ago. An amplified GNSS antenna can also be bought from several cheap sources.
 
 o	 The SDR doesn’t provide any DC current on its antenna port. It is therefore necessary to provide a power supply to the amplified antenna. This requires a bias feed “T” properly connected between the amplified antenna and the SDR tuner antenna port.
 
