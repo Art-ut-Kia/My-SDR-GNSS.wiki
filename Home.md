@@ -1,4 +1,4 @@
-Welcome to the My-SDR-GNSS wiki!
+*** My experimentations with SDR-GNSS
 
 The following picture gather all the hardware required to operate the SDR-GNSS:
 
